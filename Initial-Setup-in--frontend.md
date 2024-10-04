@@ -1,70 +1,82 @@
-### In the /frontend/ directory install `react-router-dom` for component navigation.
+the /frontend/ directory, install react-router-dom for component navigation.
+sh
 
-`npm install react-router-dom`
+Copy
+npm install react-router-dom
+Create the .js files for the Homepage, Login, and Signup components in the src/components/ directory.
+On Linux:
 
+sh
 
-### Second, in the src/components/ directory, I made .js files for the Homepage, Login, and Signup.
+Copy
+touch Homepage.js Login.js Signup.js
+On Windows, use GUI or PowerShell:
 
-`touch Homepage.js Login.js Signup.js` On Linux
+sh
 
-For Windows, use GUI or PowerShell in src/components/ directory
+Copy
 type NUL > Homepage.js
 type NUL > Login.js
 type NUL > Signup.js
+Then create basic functions for each component to return their respective pages.
 
-Then I made functions for the files to return their respective barebones page.
+[Signup.js](https://signup.js/?formCode=MG0AV3)
+javascript
 
-### Signup.js
+Copy
+function Signup() {
+  return (
+    <div>
+      <h1>Signup</h1>
+      <form>
+        <div>
+          <label htmlFor="username">Username:</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div>
+          <label htmlFor="studentEmail">Student Email:</label>
+          <input type="email" id="studentEmail" name="studentEmail" required />
+        </div>
+        <div>
+          <label htmlFor="newPassword">New Password:</label>
+          <input type="password" id="newPassword" name="newPassword" required />
+        </div>
+        <button type="submit">Signup</button>
+      </form>
+    </div>
+  );
+}
 
-`function Signup() {
-    return (
-      <div>
-        <h1>Signup</h1>
-        <form>
-          <div>
-            <label htmlFor="username">Username:</label>
-            <input type="text" id="username" name="username" required />
-          </div>
-          <div>
-            <label htmlFor="studentEmail">Student Email:</label>
-            <input type="email" id="studentEmail" name="studentEmail" required />
-          </div>
-          <div>
-            <label htmlFor="newPassword">New Password:</label>
-            <input type="password" id="newPassword" name="newPassword" required />
-          </div>
-          <button type="submit">Signup</button>
-        </form>
-      </div>
-    );
-  }
-  
-  export default Signup;`
+export default Signup;
+[Login.js](https://login.js/?formCode=MG0AV3)
+javascript
 
-### Login.js
-`function Login() {
-    return (
-      <div>
-        <h1>Login</h1>
-        <form>
-          <div>
-            <label htmlFor="username">Username:</label>
-            <input type="text" id="username" name="username" required />
-          </div>
-          <div>
-            <label htmlFor="password">Password:</label>
-            <input type="password" id="password" name="password" required />
-          </div>
-          <button type="submit">Login</button>
-        </form>
-      </div>
-    );
-  }
-  
-  export default Login;`
+Copy
+function Login() {
+  return (
+    <div>
+      <h1>Login</h1>
+      <form>
+        <div>
+          <label htmlFor="username">Username:</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div>
+          <label htmlFor="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  );
+}
 
-### Homepage.js
-`import { Link } from 'react-router-dom';
+export default Login;
+[Homepage.js](https://homepage.js/?formCode=MG0AV3)
+javascript
+
+Copy
+import { Link } from 'react-router-dom';
 
 function Homepage() {
   return (
@@ -76,12 +88,12 @@ function Homepage() {
   );
 }
 
-export default Homepage;`
+export default Homepage;
+[App.js](https://app.js/?formCode=MG0AV3)
+javascript
 
-# Now, we can add everything in App.js
-
-### App.js
-`import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+Copy
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Homepage from './components/Homepage';
 import Signup from './components/Signup';
 import Login from './components/Login';
@@ -90,16 +102,12 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/" element = {<Homepage/>} />
+        <Route path="/" element={<Homepage />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/login" element={<Login />} />
-
       </Routes>
     </Router>
   );
-
 }
-export default App;`
 
-
-
+export default App;
