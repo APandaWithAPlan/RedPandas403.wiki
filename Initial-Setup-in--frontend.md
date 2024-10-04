@@ -8,13 +8,14 @@
 `touch Homepage.js Login.js Signup.js` On Linux
 
 For Windows, use GUI or PowerShell in src/components/ directory
-`type NUL > Homepage.js
+type NUL > Homepage.js
 type NUL > Login.js
-type NUL > Signup.js`
+type NUL > Signup.js
 
 Then I made functions for the files to return their respective barebones page.
 
 ### Signup.js
+
 `function Signup() {
     return (
       <div>
