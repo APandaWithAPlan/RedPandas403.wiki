@@ -1,6 +1,6 @@
 # Welcome to the RedPandas403 wiki!
 
-## This the documentation for the /frontend directory
+## Startup documentation for /backend directory
 
 First, `mkdir PandaProf`
 
