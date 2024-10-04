@@ -4,16 +4,20 @@ npm install react-router-dom
 
 Create the .js files for the Homepage, Login, and Signup components in the src/components/ directory.
 On Linux:
+
 `touch Homepage.js Login.js Signup.js`
 On Windows, use GUI or PowerShell:
 
 `type NUL > Homepage.js`
+
 `type NUL > Login.js`
+
 `type NUL > Signup.js`
+
 
 Then create functions for each component to return their respective pages.
 
-function Signup() {
+`function Signup() {
   return (
     <div>
       <h1>Signup</h1>
@@ -36,10 +40,9 @@ function Signup() {
   );
 }
 
-export default Signup;
+export default Signup;`
 
-
-function Login() {
+`function Login() {
   return (
     <div>
       <h1>Login</h1>
@@ -58,9 +61,10 @@ function Login() {
   );
 }
 
-export default Login;
+export default Login;`
 
-import { Link } from 'react-router-dom';
+
+`import { Link } from 'react-router-dom';
 
 function Homepage() {
   return (
@@ -73,8 +77,7 @@ function Homepage() {
 }
 
 export default Homepage;
-[App.js](https://app.js/?formCode=MG0AV3)
-javascript
+
 
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Homepage from './components/Homepage';
@@ -93,4 +96,4 @@ function App() {
   );
 }
 
-export default App;
+export default App;`
