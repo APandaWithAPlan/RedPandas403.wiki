@@ -1,1 +1,0 @@
-This all goes with the original push of the frontend and backend folder to main branch
