@@ -6,6 +6,7 @@ Create the .js files for the Homepage, Login, and Signup components in the src/c
 On Linux:
 
 `touch Homepage.js Login.js Signup.js`
+
 On Windows, use GUI or PowerShell:
 
 `type NUL > Homepage.js`
