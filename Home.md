@@ -18,7 +18,7 @@ You can migrate and test the server in the backend directory with
 `python manage.py migrate`
 `python manage.py runserver`
 
-## React Setup
+## React or /frontend directory Setup
 
 Go back into root directory of project 
 
