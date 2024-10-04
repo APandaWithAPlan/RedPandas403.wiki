@@ -16,8 +16,6 @@ On Windows, use GUI or PowerShell:
 `type NUL > Signup.js`
 
 
-This all goes with the original push of the frontend and backend folder to main branch
-
 
 
 Then create functions for each component to return their respective pages.
@@ -49,4 +47,10 @@ Each route goes to a corresponding component.
 /login going to login
 
 /signup going to signup
+
+
+
+
+This all goes with the original push of the frontend and backend folder to main branch
+
 
