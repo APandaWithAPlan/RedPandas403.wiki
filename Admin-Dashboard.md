@@ -23,8 +23,8 @@ The Admin Dashboard provides administrators with a centralized interface to mana
 
 - **Subject Submission:**
   - Displays a list of submissions reported by users on the homepage for potential new subjects to be added.
-  - Allows admins to review each post and decide on actions such as deleting or marking them as reviewed.
-  - Managed through `ReportedPosts.js`, which retrieves and displays reported posts from the backend.
+  - Allows admins to review each post and decide on actions such as adding the said subject.
+  - Managed through `ReportedUsers.js`, which retrieves and displays submissions from the backend.
 
 ### Usage
 1. **Navigate** to the Admin Dashboard from the main application menu.
