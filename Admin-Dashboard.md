@@ -21,12 +21,20 @@ The Admin Dashboard provides administrators with a centralized interface to mana
   - Allows admins to review each post and decide on actions such as deleting or marking them as reviewed.
   - Managed through `ReportedPosts.js`, which retrieves and displays reported posts from the backend.
 
+- **Subject Submission:**
+  - Displays a list of submissions reported by users on the homepage for potential new subjects to be added.
+  - Allows admins to review each post and decide on actions such as deleting or marking them as reviewed.
+  - Managed through `ReportedPosts.js`, which retrieves and displays reported posts from the backend.
+
 ### Usage
 1. **Navigate** to the Admin Dashboard from the main application menu.
 2. **Access Sections:** Use the sidebar or navigation tabs to access each section (User Verification, Reported Posts, Reported Users).
 3. **Perform Actions:** Within each section, admins can view the relevant information and take actions, such as:
    - **User Verification:** Approve or deny user verification requests directly within `UserVerification.js`.
    - **Reported Posts:** Review, delete, or mark posts as reviewed within `ReportedPosts.js`.
+   - **Subject Submission:** Review submissions for potential new subjects.
+
+
 
 ### Example Workflows
 - **Verifying a User:** 
@@ -38,4 +46,8 @@ The Admin Dashboard provides administrators with a centralized interface to mana
   1. Navigate to the "Reported Posts" section.
   2. Select a post from the list to review its content.
   3. Decide whether to delete the post or mark it as reviewed.
+
+- **Reviewing a Reported Post:**
+  1. Navigate to the "Subject Submission" section.
+  2. Review any post from the list for consideration.
 
